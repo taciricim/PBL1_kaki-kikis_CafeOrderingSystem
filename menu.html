@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+         <meta charset="UTF-8" />
+         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+         <title>menu | ngopi grounds.</title>
+         <link rel="stylesheet" href="style.css" />
+         <link
+            href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+            rel="stylesheet"
+        />
+    </head>
+
+    <body>
+
+        <header class="header">
+
+        <a href="#home" class="logo">
+            ngopi grounds.
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="menu.html">menu</a>
+            <a href="about.html">about</a>
+            <a href="contact.html">contact</a>
+            <a href="cart.html"><i class='bx bxs-cart'></i></a>
+            <a href="login.html"><i class='bx bx-user'></i></a>
+        </nav>
+
+    </header>
+
+        <section class="menu-main" id="menu-main">
+        <h2 class="menu-title">our menu</h2>
+
+        <div class="menu-container">
+            <div class="menu-card">
+            <img src="img/menu/f1.jpeg">
+            <div class="menu-info">
+                <h3>Tiramisu Petit Tarte</h3>
+                <p>Decadent chocolate with hints of espresso.</p>
+                <div class="price-cart">
+                <span class="price">RM12</span>
+                <button class="cart-btn" onclick="addToCart('Tiramisu Petit Tarte', 12)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+
+            <div class="menu-card">
+            <img src="img/menu/f2.jpg">
+            <div class="menu-info">
+                <h3>Canele</h3>
+                <p>The custardy classic. Our specialty.</p>
+                <div class="price-cart">
+                <span class="price">RM9</span>
+                <button class="cart-btn" onclick="addToCart('Canele', 9)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+
+            <div class="menu-card">
+            <img src="img/menu/f3.jpeg">
+            <div class="menu-info">
+                <h3>Raspberry Tart</h3>
+                <p>The tartness of raspberry.</p>
+                <div class="price-cart">
+                <span class="price">RM10</span>
+                <button class="cart-btn" onclick="addToCart('Raspberry Tart', 10)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+
+            <div class="menu-card">
+            <img src="img/menu/d1.jpeg">
+            <div class="menu-info">
+                <h3>Raspberry Refresher</h3>
+                <p>Taste the summer.</p>
+                <div class="price-cart">
+                <span class="price">RM11</span>
+                <button class="cart-btn" onclick="addToCart('Raspberry Refresher', 11)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+
+            <div class="menu-card">
+            <img src="img/menu/d2.jpeg">
+            <div class="menu-info">
+                <h3>Banana Bread Latte</h3>
+                <p>Banana!!!</p>
+                <div class="price-cart">
+                <span class="price">RM13</span>
+                <button class="cart-btn" onclick="addToCart('Banana Bread Latte', 13)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+
+            <div class="menu-card">
+            <img src="img/menu/d3.jpeg">
+            <div class="menu-info">
+                <h3>RIKU Matcha</h3>
+                <p>If matcha tastes like grass then we are simply cows.</p>
+                <div class="price-cart">
+                <span class="price">RM10</span>
+                <button class="cart-btn" onclick="addToCart('RIKU Matcha', 10)"><i class='bx bx-cart'></i></button>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="social-icons">
+
+                <a href="#">
+                    <i class="bx bxl-facebook"></i>
+                </a>
+                <a href="#">
+                    <i class="bx bxl-instagram-alt"></i>
+                </a>
+                <a href="#">
+                    <i class="bx bxl-twitter"></i>
+                </a>
+            </div>
+
+            <ul class="list">
+                <li>
+                    <a href="#">FAQ</a>
+                </li>
+
+                <li>
+                    <a href="menu.html">menu</a>
+                </li>
+
+                <li>
+                    <a href="about.html">about us</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">contact</a>
+                </li>
+            </ul>
+
+            <p class="copyright">
+                © ngopi grounds. | All Rights Reserved.
+            </p>
+    </footer>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
